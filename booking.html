@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>SkyWay Travels - Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>SkyWay Travels</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="packages.html">Packages</a>
+        <a href="booking.html">Booking</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">About/Contact</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h2>Book Your Trip</h2>
+    <p>Fill in the booking form below with your details and we will contact you with confirmation.</p>
+
+    <form>
+        <div class="form-group">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="fullname" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email ID:</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="phone">Mobile Number:</label>
+            <input type="tel" id="phone" name="phone" required>
+        </div>
+
+        <div class="form-group">
+            <label for="destination">Destination:</label>
+            <input type="text" id="destination" name="destination" placeholder="e.g. Goa, Manali" required>
+        </div>
+
+        <div class="form-group">
+            <label for="package">Select Package:</label>
+            <select id="package" name="package" required>
+                <option value="">--Choose Package--</option>
+                <option value="Beach Escape">Beach Escape (Goa)</option>
+                <option value="Himalayan Adventure">Himalayan Adventure (Manali)</option>
+                <option value="Royal Heritage">Royal Heritage (Jaipur &amp; Udaipur)</option>
+                <option value="Island Paradise">Island Paradise (Andaman)</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="startdate">Start Date:</label>
+            <input type="date" id="startdate" name="startdate" required>
+        </div>
+
+        <div class="form-group">
+            <label for="enddate">End Date:</label>
+            <input type="date" id="enddate" name="enddate" required>
+        </div>
+
+        <div class="form-group">
+            <label for="travellers">No. of Travellers:</label>
+            <input type="number" id="travellers" name="travellers" min="1" value="1">
+        </div>
+
+        <div class="form-group">
+            <label for="roomtype">Room Type:</label>
+            <select id="roomtype" name="roomtype">
+                <option value="Standard">Standard</option>
+                <option value="Deluxe">Deluxe</option>
+                <option value="Suite">Suite</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="meal">Meal Plan:</label>
+            <select id="meal" name="meal">
+                <option value="Breakfast only">Breakfast only</option>
+                <option value="Half Board">Half Board (Breakfast + Dinner)</option>
+                <option value="Full Board">Full Board (All Meals)</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="comments">Special Requests:</label>
+            <textarea id="comments" name="comments" placeholder="Any special needs or preferences"></textarea>
+        </div>
+
+        <div class="form-group">
+            <label></label>
+            <input type="submit" value="Submit Booking">
+        </div>
+    </form>
+</div>
+
+<footer>
+    &copy; 2025 SkyWay Travels. All rights reserved.
+</footer>
+</body>
+</html>
